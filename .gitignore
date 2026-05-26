@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+
+# Output data (don't commit scraped data to git)
+Amazon_laptops.csv
+debug_*.html
+
+# macOS
+.DS_Store
+
+# Virtual environments
+venv/
+.venv/
